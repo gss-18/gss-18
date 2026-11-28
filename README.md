@@ -1,4 +1,4 @@
-<a href="https://gsstrivikram.vercel.app">
+<a href="https://www.trivikram.site">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <img alt="Hi, I'm Trivikram. I build AI that gets it right, or tells you it can't." src="assets/header-light.svg" width="100%">
@@ -6,7 +6,7 @@
 </a>
 
 <p>
-  <a href="https://gsstrivikram.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-gsstrivikram.vercel.app-7ee0a8?style=for-the-badge&labelColor=16130f"></a>
+  <a href="https://www.trivikram.site"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-trivikram.site-7ee0a8?style=for-the-badge&labelColor=16130f"></a>
   <a href="https://www.linkedin.com/in/gss-trivikram/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-gss--trivikram-9cc3ff?style=for-the-badge&labelColor=16130f"></a>
   <a href="mailto:gsstrivikram18@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-say%20hi-ffd84d?style=for-the-badge&labelColor=16130f"></a>
 </p>

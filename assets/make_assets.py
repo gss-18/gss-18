@@ -1,4 +1,4 @@
-"""Generate the profile README graphics (light + dark SVGs), styled to match gsstrivikram.vercel.app.
+"""Generate the profile README graphics (light + dark SVGs), styled to match trivikram.site.
 
 Inputs (assets/data/), all real project data:
   event_study.json   monthly inside-vs-outside effect, NYC congestion pricing (nyc-congestion)
