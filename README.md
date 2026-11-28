@@ -1,23 +1,74 @@
-<h1 align="center">Hi 👋, I'm GSS Trivikram</h1>
-<h3 align="center">As an aspiring data scientist, I am eagerly exploring opportunities to channel my passion for cutting-edge web development and data-driven solutions. My background as a Web Developer Intern at Brainerd Solutions and Project Trainee at Bosch has equipped me with advanced proficiencies in Next.js, AWS Lambda, DynamoDB, and ReactJS. These skills have empowered me to create multi-tenant web portals, seamlessly integrate identity management systems, and orchestrate engaging events. With a strong foundation in project management, technical prowess, and a collaborative spirit, I am excited to contribute to meaningful outcomes in the field of data science.</h3>
+<a href="https://gsstrivikram.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img alt="Hi, I'm Trivikram. I build AI that gets it right, or tells you it can't." src="assets/header-light.svg" width="100%">
+  </picture>
+</a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gss-18&label=Profile%20views&color=0e75b6&style=flat" alt="gss-18" /> </p>
-
-- 🔭 I’m currently working with Wyantt College of Optical Sciences, University Of Arizona, Tucosn, Arizona. 
-
-- 💬 Ask me about **Data Science and WebDevelopment**
-
-- 📫 How to reach me **gsstrivikram18@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/gss-trivikram/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/gss-trivikram/" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/gsstrivikram.18/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/gsstrivikram.18/" height="30" width="40" /></a>
+<p>
+  <a href="https://gsstrivikram.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-gsstrivikram.vercel.app-7ee0a8?style=for-the-badge&labelColor=16130f"></a>
+  <a href="https://www.linkedin.com/in/gss-trivikram/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-gss--trivikram-9cc3ff?style=for-the-badge&labelColor=16130f"></a>
+  <a href="mailto:gsstrivikram18@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-say%20hi-ffd84d?style=for-the-badge&labelColor=16130f"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+I'm a **Data Scientist & Applied AI Engineer at Digital Starr Technologies**. At work I'm the technical lead on AI search for a
+public-sector portal: Azure OpenAI + Azure AI Search, 0.6 s median, with guardrails that return nothing rather than a confident
+wrong answer. On weekends I pick one honest question and chase it with data.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=gss-18&show_icons=true&locale=en&layout=compact" alt="gss-18" /></p>
-<br>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gss-18&show_icons=true&locale=en" alt="gss-18" /></p>
+### Things I've built 🛠️
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://gss-18.github.io/nyc-congestion/site/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-nyc-dark.svg">
+          <img alt="nyc-congestion: naive -15.9%, real -1.4%" src="assets/card-nyc-light.svg" width="100%">
+        </picture>
+      </a>
+      <b><a href="https://github.com/gss-18/nyc-congestion">nyc-congestion</a></b><br>
+      Causal study of 1.06B trips, plus a LightGBM forecast served by FastAPI.
+      <a href="https://gss-18.github.io/nyc-congestion/site/">Case study</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/gss-18/abstain-rag">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-abstain-dark.svg">
+          <img alt="abstain-rag: 91% of unanswerable questions refused before the LLM runs" src="assets/card-abstain-light.svg" width="100%">
+        </picture>
+      </a>
+      <b><a href="https://github.com/gss-18/abstain-rag">abstain-rag</a></b><br>
+      A label-free refusal gate, an LLM judge checked against humans, and retriever fine-tuning.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://gss-18.github.io/rfp-agent/site/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-rfp-dark.svg">
+          <img alt="rfp-agent: 10,773 federal contract notices scored" src="assets/card-rfp-light.svg" width="100%">
+        </picture>
+      </a>
+      <b><a href="https://github.com/gss-18/rfp-agent">rfp-agent</a></b><br>
+      An MCP server and agent that finds federal contracts worth bidding on.
+      <a href="https://gss-18.github.io/rfp-agent/site/">Project page</a>
+    </td>
+  </tr>
+</table>
+
+All three are open source and run on free, local models.
+
+### What I work with 🧰
+
+| | |
+|---|---|
+| **LLMs & RAG** | Azure OpenAI · Azure AI Search · Copilot Studio · RAG · MCP · LangGraph · LLM evals · Ollama |
+| **Machine learning** | PyTorch · Hugging Face · scikit-learn · XGBoost · LightGBM · causal inference · fine-tuning |
+| **Engineering** | Python · SQL · C#/.NET · TypeScript · FastAPI · React · Next.js |
+| **Cloud & MLOps** | Azure · AWS · Docker · GitHub Actions · MLflow · SQL Server · Power BI |
+
+### A few facts ☕
+
+- 🎓 M.S. Data Science, University of Arizona · 🏆 NSF VITAL Prize Challenge finalist
+- 🏅 [Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)](https://learn.microsoft.com/api/credentials/share/en-us/TrivikramGummarajShivakumarSridevi-1368/C08877B1EF3D879F?sharingId=53DD9B63EF458BBF)
+- 💬 Ask me about RAG, LLM evaluation, agents, or why the naive number is usually wrong.
+
+<sub>Graphics are generated from real project data by <a href="assets/make_assets.py">assets/make_assets.py</a>.</sub>

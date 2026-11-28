@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img"
+  aria-label="Hi, I'm Trivikram. I build AI that gets it right, or tells you it can't. Data Scientist and Applied AI Engineer.">
+<style>
+  .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; } .m { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  .grow { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow .9s cubic-bezier(.2,.7,.2,1) .4s forwards; }
+  .pop { opacity: 0; animation: pop .5s ease-out forwards; }
+  .blink { animation: blink 1.8s ease-in-out infinite; }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes pop { to { opacity: 1; } }
+  @keyframes blink { 50% { opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) {
+    .grow { animation: none; transform: none; } .pop { animation: none; opacity: 1; } .blink { animation: none; }
+  }
+</style><defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#f6f1e7" stroke-opacity="0.05"/></pattern></defs><rect width="1200" height="340" fill="#14120f"/><rect width="1200" height="340" fill="url(#g)"/>
+<rect x="48" y="38" width="340" height="34" rx="17" fill="#1e1b17" stroke="#f6f1e7" stroke-width="2"/>
+<circle cx="70" cy="55" r="5.5" fill="#22c55e" class="blink"/>
+<text x="84" y="60" class="s" font-size="14.5" font-weight="500" fill="#f6f1e7">Open to Applied AI &amp; Data Science roles</text>
+<text x="48" y="126" class="s" font-size="44" font-weight="800" fill="#f6f1e7" letter-spacing="-1">Hi, I'm Trivikram 👋</text>
+<rect x="272" y="172" width="206" height="22" rx="5" fill="#7ee0a8" class="grow"/>
+<text x="48" y="190" class="s" font-size="38" font-weight="800" fill="#f6f1e7" letter-spacing="-1">I build AI that gets it right,</text>
+<text x="48" y="236" class="s" font-size="38" font-weight="800" fill="#f6f1e7" letter-spacing="-1">or tells you it can't.</text>
+<text x="48" y="276" class="s" font-size="17" fill="#b3aa9c">Data Scientist &amp; Applied AI Engineer at Digital Starr Technologies</text>
+<rect x="48" y="294" width="414" height="30" rx="8" fill="none" stroke="#f6f1e7" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="62" y="314" class="s" font-size="13.5" font-weight="600" fill="#f6f1e7">🏅 Microsoft Certified: Azure AI Apps &amp; Agents</text>
+<rect x="390" y="299" width="64" height="20" rx="5" fill="#9cc3ff" stroke="#f6f1e7" stroke-width="1.5"/>
+<text x="422" y="314" text-anchor="middle" class="s" font-size="12.5" font-weight="700" fill="#16130f">AI-103</text>
+<g transform="rotate(1 970 175)">
+  <rect x="768" y="44" width="410" height="278" rx="20" fill="#f6f1e7"/><rect x="760" y="36" width="410" height="278" rx="20" fill="#1e1b17" stroke="#f6f1e7" stroke-width="2.5"/>
+  <path d="M760 56 a20 20 0 0 1 20 -20 h370 a20 20 0 0 1 20 20 v20 h-410 z" fill="#9cc3ff"/>
+  <line x1="760" y1="76" x2="1170" y2="76" stroke="#f6f1e7" stroke-width="2.5"/>
+  <circle cx="782" cy="56" r="5.5" fill="#fff" stroke="#16130f" stroke-width="2"/><circle cx="800" cy="56" r="5.5" fill="#fff" stroke="#16130f" stroke-width="2"/>
+  <circle cx="818" cy="56" r="5.5" fill="#fff" stroke="#16130f" stroke-width="2"/>
+  <text x="836" y="61" class="s" font-size="14" font-weight="600" fill="#16130f">ask-trivikram · a tiny agent</text>
+  <g class="pop" style="animation-delay:0.6s"><rect x="1003" y="100" width="146" height="36" rx="12" fill="#f6f1e7"/><rect x="1000" y="97" width="146" height="36" rx="12" fill="#ffd84d" stroke="#f6f1e7" stroke-width="2.5"/><text x="1073" y="120" text-anchor="middle" class="s" font-size="15" font-weight="600" fill="#16130f">Best project?</text></g><g class="pop" style="animation-delay:1.2s"><rect x="782" y="148" width="330" height="32" rx="10" fill="#2a2620" stroke="#f6f1e7" stroke-width="2" stroke-dasharray="6 4"/><text x="796" y="169" class="m" font-size="12.5" fill="#b3aa9c">→ tool: list_projects(sort='impact')</text></g><text x="798" y="214" class="s pop" font-size="15" fill="#f6f1e7" style="animation-delay:1.9s">abstain-rag! It refuses 91% of the</text><text x="798" y="236" class="s pop" font-size="15" fill="#f6f1e7" style="animation-delay:1.9s">questions it can't answer, before</text><text x="798" y="258" class="s pop" font-size="15" fill="#f6f1e7" style="animation-delay:1.9s">the LLM even runs. 🙂</text><rect x="782" y="196" width="300" height="78" rx="12" fill="none" stroke="#f6f1e7" stroke-width="2" class="pop" style="animation-delay:1.9s"/>
+</g>
+</svg>
